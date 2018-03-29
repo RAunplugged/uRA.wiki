@@ -1,4 +1,4 @@
-There are three parts to the project that needs to be tended carefully if it is to succeed. These are scripting, features and engine. Balancing is seperated towards its own category. Balancing being the spearhead of the project will be effective only with the other topics providing sufficient thrust.
+There are three parts to the project that needs to be tended carefully if it is to succeed. These are scripting, features and engine. Balancing is seperated towards its own category. Balancing being the spearhead of the project will be effective only with the other topics providing sufficient thrust!
 
 For the time being all tasks are listed up in [Milestones](https://github.com/RAunplugged/uRA/milestones), ranked according to their importance related to the vitality of the project.
 
