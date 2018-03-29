@@ -5,7 +5,7 @@ Good day, Commander, and welcome to the hub that is to make clear everything abo
 ### Goals and motivations
 
 * [[What is, and why is uRA?]]
-* [[The Triple Alliance]]
+* [[The Great Work]]
 * [[Balancing]]
 * [[Time & Date]]
 
