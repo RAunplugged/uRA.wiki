@@ -6,6 +6,7 @@ Good day, Commander, and welcome to the hub that is to make clear everything abo
 
 * [[What is, and why is uRA?]]
 * [[The Triple Alliance]]
+* [[Balancing]]
 
 ### Contact
 
