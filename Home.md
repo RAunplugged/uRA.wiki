@@ -10,6 +10,7 @@ Good day, Commander, and welcome to the hub that is to make clear everything abo
 * [[Time & Date]]
 
 ### Tasks and priorities
+* Finish this damn page :+1: 
 
 ### Contributing
 
