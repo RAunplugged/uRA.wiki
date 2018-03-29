@@ -11,6 +11,8 @@ Good day, Commander, and welcome to the hub that is to make clear everything abo
 
 ### Tasks and priorities
 
+### Contributing
+
 ### Contact
 
 For a direct line of communication feel free to visit [Red Alert Unplugged on Discord](https://discord.gg/KMWnrcB) or email the project author at SoScared123@Gmail.com.
