@@ -7,6 +7,11 @@ Good day, Commander, and welcome to the hub that is to make clear everything abo
 * [[What is, and why is uRA?]]
 * [[The Triple Alliance]]
 * [[Balancing]]
+* [[Time & Date]]
+
+### Resources
+
+OpenRA has a vast repository of information related to modding and contributing.
 
 ### Contact
 
