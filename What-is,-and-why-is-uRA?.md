@@ -1,5 +1,3 @@
-**Goals and motivations**
-
 In a nutshell, as a mod RA Unplugged reaps the feature benefits of its parent project development, [OpenRA](https://github.com/OpenRA/OpenRA), with the opportunity of promoting features and reach for goals primarily for its own benefit, as opposed to being a modder friendly developer platform.
 
 Branching out from the RA mod of OpenRA, RA Unplugged continues a development that's allowed OpenRA and its default mods to be enjoyed by thousands of players and sprawled a much dedicated and vibrant online community. With over 10 years of development the flagship mod of OpenRA, Red Alert, experienced a slow, but steady progress year by year that eventually allowed for a more complex structure to be explored in-game while simoultaneously developing user friendly features that served to sustain and grow contributions and activity beyond core game development. 
