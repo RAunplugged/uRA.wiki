@@ -12,7 +12,12 @@ These pages provide oversight as to its general content, stated goals and the re
 * [[Schedule]]
 
 ### Tasks and priorities
+* [[Scripted Missions]]
+* [[Features]]
+* [[Engine]]
 * Finish this damn page :+1: 
+
+### Balancing
 
 ### Contributing
 
