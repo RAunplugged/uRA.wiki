@@ -4,7 +4,7 @@
 * [[Balancing]]
 * [[Schedule]]
 
-**Goals and motivations**
+**Task and priorities**
 * [[Scripted Missions]]
 * [[Features]]
 * [[Engine]]
