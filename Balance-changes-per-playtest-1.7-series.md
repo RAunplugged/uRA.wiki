@@ -1,7 +1,7 @@
 Continued from the 1.6b balance patch for the official RA mod with release-20171014. The changes presented with 1.7 are based partially on a previously planned 1.6c and taking advantage of new ideas sprawling from the playing community, including values put forth by [Smitty's playtesting](http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&t=20324) for the official RA mod.
 
-### Values for map playtest 1.7.9 (final):
 ###
+## Values for map playtest 1.7.9 (final):
 
 **Release 2017.10.14 Stance change removal**
 
@@ -18,6 +18,7 @@ Continued from the 1.6b balance patch for the official RA mod with release-20171
 **Weapons' range increases across the board**
 * All +1c0 (Aircraft +2c0, AAGun +1c0, SAM +1c512, V2 +2c0,)
 
+###
 ## Infantry
 
 **Dog**
