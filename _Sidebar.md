@@ -5,6 +5,6 @@
 * [[Schedule]]
 
 **Task and priorities**
-* [[Scripted Missions]]
+* [[Scripted Maps and Missions]]
 * [[Features]]
 * [[Engine]]
