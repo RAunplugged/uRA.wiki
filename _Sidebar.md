@@ -8,3 +8,6 @@
 * [[Scripted Maps and Missions]]
 * [[Features]]
 * [[Engine]]
+
+**Balancing**
+* [[Changes per playtest 1.7]]
