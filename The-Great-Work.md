@@ -8,7 +8,9 @@ Providing guides and stories, lua scripts make maps come alive and if done right
 
 ### Features
 
-Although this by definition includes everything brought aboard uRA, by 'Features' we mean tasks that brings aboard new elements or fixes that enhances the user experience. This broad category involves user interface, new game mechanics, fixes, etc. Frequently these tasks has crossovers with OpenRA's issue tracker, meaning the specific issue may be dealt with the parent project, however the purpose of listing these in the project's priority list (Milestones) is to put added emphasis to its importance. With these issues the mod project either aids the parent project's contribution towards its completion or simply adopts the issue, should the parent project stall or discontinue the issue based on reasons that e.g. involves coding standards and/or incompatible issues regarding other mods.
+Although this by definition includes everything brought aboard uRA, by 'Features' we mean tasks that brings aboard new elements or fixes that enhances the user experience. This broad category involves user interface, new game mechanics, fixes, etc. All relevant issues regarding the project are listed in the project's priority list (Milestones).
+
+Frequently these tasks has crossovers with OpenRA's issue tracker, meaning the specific issue may be dealt with the parent project, however the purpose of listing these in the project's priority list is to put added emphasis to its importance. With these issues the mod project either aids the parent project's contribution towards its completion or simply adopts the issue, should the parent project stall or discontinue the issue based on reasons that e.g. involves coding standards and/or incompatible issues regarding other mods.
 
 ### Engine
 
