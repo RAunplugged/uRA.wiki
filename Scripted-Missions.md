@@ -1,5 +1,5 @@
-### Mod maps #6
+### Mod maps - [#6](https://github.com/RAunplugged/uRA/issues/6)
 
-### Tutorial Missions https://github.com/RAunplugged/uRA/issues/5
+### Tutorial Missions - [#5](https://github.com/RAunplugged/uRA/issues/5)
 
-### Campaign Missions https://github.com/RAunplugged/uRA/issues/7
+### Campaign Missions - [#7](https://github.com/RAunplugged/uRA/issues/7)
