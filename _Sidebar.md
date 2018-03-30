@@ -3,3 +3,8 @@
 * [[The Great Work]]
 * [[Balancing]]
 * [[Schedule]]
+
+**Goals and motivations**
+* [[Scripted Missions]]
+* [[Features]]
+* [[Engine]]
