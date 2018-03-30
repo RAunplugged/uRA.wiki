@@ -9,7 +9,7 @@ These pages provide oversight as to its general content, stated goals and the re
 * [[What is, and why is uRA?]]
 * [[The Great Work]]
 * [[Balancing]]
-* [[Time & Date]]
+* [[Schedule]]
 
 ### Tasks and priorities
 * Finish this damn page :+1: 
