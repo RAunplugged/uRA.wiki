@@ -1,6 +1,6 @@
 # **Red Alert: Unplugged**
 
-Good day, Commander, and welcome to the hub of the RA Unplugged mod, or uRA, as a game and mod based off the OpenRA engine!
+Good day, Commander, and welcome to the hub of Red Alert Unplugged, or uRA, a game and mod based off the OpenRA engine!
 
 These pages provide oversight as to its general content, stated goals and the required process necessary to accomplish these goals. As a manifest it aims to aid both the curious and those looking to contribute towards the project in any particular way.
 
