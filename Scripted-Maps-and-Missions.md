@@ -1,6 +1,6 @@
 ### Mod maps - associated issue [#6](https://github.com/RAunplugged/uRA/issues/6)
 
-A selection of community mod maps that are curated withing a map chooser category.
+A selection of community mod maps that are curated within a map chooser category.
 
 ### Tutorial Missions - [#5](https://github.com/RAunplugged/uRA/issues/5)
 
