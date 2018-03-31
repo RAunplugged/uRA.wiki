@@ -14,3 +14,8 @@
 **Balancing**
 * [[Changes post-playtest 1.7]]
 * [[Playtest 1.8]]
+
+**Contributing**
+* [[Getting involved]]
+* [[Help and Resources]]
+* [[The BountyPool!]]
