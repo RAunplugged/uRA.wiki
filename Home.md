@@ -18,6 +18,7 @@ These pages provide oversight as to its general content, stated goals and the re
 
 ### Balancing
 * [[Changes per playtest 1.7]]
+* [[Playtest 1.8]]
 
 ### Contributing
 
