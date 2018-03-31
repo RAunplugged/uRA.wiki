@@ -7,7 +7,7 @@ These pages provide oversight as to its general content, stated goals and the re
 ### Goals and motivations
 
 * [[What is, and why is uRA?]]
-* [[Scripts, Features and Engine]]
+* [[Scripts, Features, Engine]]
 * [[Balancing]]
 * [[Schedule]]
 
