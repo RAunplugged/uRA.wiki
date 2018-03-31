@@ -10,4 +10,5 @@
 * [[Engine]]
 
 **Balancing**
-* [[Changes per playtest 1.7]]
+* [[Changes post-playtest 1.7]]
+* [[Playtest 1.8]]
