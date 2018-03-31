@@ -15,7 +15,6 @@ These pages provide oversight as to its general content, stated goals and the re
 * [[Scripted Maps and Missions]]
 * [[Features]]
 * [[Engine]]
-* Finish this damn page :+1: 
 
 ### Balancing
 * [[Changes per playtest 1.7]]
