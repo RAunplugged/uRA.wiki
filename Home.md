@@ -21,6 +21,9 @@ These pages provide oversight as to its general content, stated goals and the re
 * [[Playtest 1.8]]
 
 ### Contributing
+* [[Getting involved]]
+* [[Help and Resources]]
+* [[BountyPool]]
 
 ### Contact
 
