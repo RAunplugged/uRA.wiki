@@ -11,4 +11,4 @@ Supporting scripted maps and missions a few issues need to be dealt with in orde
 * [[#3]](https://github.com/RAunplugged/uRA/issues/3): Allow lobby admins to kick spectators in-game.
 * [[#4]](https://github.com/RAunplugged/uRA/issues/4): Add on/off toggle option for the chat as a player/observer.
 * [[#1]](https://github.com/RAunplugged/uRA/issues/1): Fix Minimap showing opponent's ore harvest through the fog-of-war.
-[[#37]](https://github.com/RAunplugged/uRA/issues/37): Integrate the spectator/observer info UI.
+* [[#37]](https://github.com/RAunplugged/uRA/issues/37): Integrate the spectator/observer info UI.
