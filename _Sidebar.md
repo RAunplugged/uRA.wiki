@@ -1,6 +1,6 @@
 **Goals and motivations**
 * [[What is, and why is uRA?]]
-* [[The Great Work]]
+* [[Scripts, Features, Engine]]
 * [[Balancing]]
 * [[Schedule]]
 
