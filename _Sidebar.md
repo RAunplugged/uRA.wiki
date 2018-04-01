@@ -17,5 +17,4 @@
 
 **Contributing**
 * [[Getting involved]]
-* [[Help and Resources]]
 * [[The BountyPool!]]
