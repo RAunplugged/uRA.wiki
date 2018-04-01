@@ -11,4 +11,4 @@ The issues pages are filled with tasks that has their tag with different priorit
 Ah... delicious PRs. For the newcomer, pull requests represents the portal into the world of code and programming. Although no programming skills are necessary to execute a successful PR they do put the user face to face with new terminologies and protocols used by professional programmers. A pull request is the process of which contributors can add changes to the project that they did with their own copy of the game (repository) located on their computer.
 
 ### [OpenRA Wiki](https://github.com/OpenRA/OpenRA/wiki)
-OpenRA's GitHub has extensive guides on pretty much everything related to modding and contributing with step-by-step instructions on how to set up your developer environment. You'll also find tons of resources on topics that directly affects the RA Unplugged project.
+OpenRA's GitHub has extensive guides on pretty much everything related to modding and contributing with step-by-step instructions on how to set up your developer environment. You'll also find tons of resources on topics that directly affects the Unplugged mod project.
