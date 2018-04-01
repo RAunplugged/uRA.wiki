@@ -5,7 +5,7 @@
 
 ### Tagged Issues
 
-### What?
+### What!?
 That's right, we're running our little hedge fund aimed to throw money at problems! 
 
 Bounties aren't set to make anybody rich but provides that little bit of dopamine shot at the completion of a task valued by the project. Practically a bounty can be attached to anything project related but primarily they are to be tagged on issues.
