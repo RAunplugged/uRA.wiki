@@ -1,9 +1,9 @@
-### Current BountyPool
-# Total $240,92
+## Total $240,92
 * $40,92 - Twitch Revenue - $40,92
 * $60 - YouTube leftover Revenue
 * $140 - BountySource refunds
 
+### What?
 That's right, we're running our little hedge fund aimed to throw money at problems! 
 
 Bounties aren't set to make anybody rich but provides that little bit of dopamine shot at the completion of a task valued by the project. Practically a bounty could be attached to anything but primarily it's attached to issues. 
