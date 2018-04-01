@@ -1,5 +1,4 @@
-_"There's nothing to it but to do it."_
-FiveAces, former RAGL Champion
+_"There's nothing to it but to do it."_ - FiveAces, former RAGL Champion
 
 ### [RA Unplugged on Discord](https://discord.gg/KMWnrcB)
 Contributing happens on so many different levels. Code whisperers often find problems and solutions right off the repository. Conversations happens with the project's issues and pull requests. For many however, Discord is a good start on any subject matter and is useful for instant discussions on any subject matter.
