@@ -3,7 +3,7 @@ Opens after the first RA Unplugged release.
 # Points of interest
 ### Potential ground-breakers
 * Veterancy to deliver different bonuses per faction and/or per unit. [#25](https://github.com/RAunplugged/uRA/issues/25)
-* Service Depot to purchase rank upgrades using its repair sequence. [#26](https://github.com/RAunplugged/uRA/issues/26)
+* Use Service Depot to purchase rank upgrades using its repair sequence. [#26](https://github.com/RAunplugged/uRA/issues/26)
 
 ### Quality of life
 * Mobile Gap Generator's ability to toggle on/off. [#10](https://github.com/RAunplugged/uRA/issues/10)
