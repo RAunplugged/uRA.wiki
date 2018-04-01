@@ -22,7 +22,6 @@ These pages provide oversight as to its general content, stated goals and the re
 
 ### Contributing
 * [[Getting involved]]
-* [[Help and Resources]]
 * [[The BountyPool!]]
 
 ### Contact
