@@ -1,4 +1,4 @@
-_"There's nothing to but to do it."_
+_"There's nothing to it but to do it."_
 - FiveAces
 
 ### [RA Unplugged on Discord](https://discord.gg/KMWnrcB)
