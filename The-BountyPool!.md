@@ -3,6 +3,8 @@
 * $60 - YouTube leftover Revenue
 * $140 - BountySource refunds
 
+### Tagged Issues
+
 ### What?
 That's right, we're running our little hedge fund aimed to throw money at problems! 
 
