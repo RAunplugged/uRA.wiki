@@ -81,6 +81,7 @@ Basically 10% damage increase across the board. Currently the Light Tank is play
 * Available with Radar Dome
 * Create Shroud: 7c256, up from 6c0
 * Cost: $1100, down from $1200
+* GAP effect toggable with 'deploy'.
 
 **Chrono Tank**
 * Chrono Distance: 14, up from 12
@@ -104,6 +105,12 @@ Cloak detection change is intended to conform with the 6c0 detection range stand
 * Mid-range seismic damage: 12c0
 * Detonation range: 7c256 (primarily eliminates Walls)
 * Killed off with Iron Curtain (with future plans on getting IC to trigger Detonation)
+
+**Mammoth-KV-8** (New unit available only for Ukraine)
+* Twin-barreled flame turrets, Anti-tank Tusk Missiles.
+* Unique properties: 800HP, 63 speed.
+* Strong vs infantry, buildings.
+* Weak vs Heavy Armor, Air.
 
 **Vehicle husks**
 * Added DeathVision, range: 2c512, duration: 80 (ca. 5 seconds)
@@ -136,6 +143,7 @@ Reveals 12c0, up from 10c0
 
 **Missile Sub**
 * Inaccuracy: 1c512, down from 2c938
+* Damage (Anti-Air): 16, up from 15 (increases likelihood of one-shooting air units) 
 
 **Cruiser**
 * Range: 18c0, up from 16c0
@@ -158,6 +166,20 @@ With vehicles taking up 3 slots and infantry 1 with the new 15 slots cargo capac
 
 Brings a small advantage to the Allied player being dominated at sea which practically stands as check-mate once the opponent has control over the player's shore line.
 
+**Fake Structures**
+* Damage threshold: 25%, up from 10%
+* Buildable off of other fake structures.
+* Infiltrated fake structure tag visible by default.
+
+* Added Fake Barracks for France.
+
+**Civilian/Neutral Structures**
+
+* Removed auto-targeting vs enemy captured neutral structures - Oil, Hospital, etc.
+
+###
+## Defensive Structures
+
 **GAP Generator**
 * Available with Radar Dome
 * Creates Shroud: 7c256, up from 6c0
@@ -171,18 +193,3 @@ Brings a small advantage to the Allied player being dominated at sea which pract
 * Cost: $800, up from $700
 
 The 350HP Pillbox/FlameTurret are killed off with two V2 shots and off course generally easier to deal with. The Camo Pillbox retaining its 400HP and it's 6c0 cloak detection range makes it worthwhile to jack the price back up to the pre-release1014 level.
-
-**Fake Structures**
-* Damage threshold: 25%, up from 10%
-
-* Added Fake Barracks for France.
-
-**Civilian/Neutral Structures**
-
-* Removed auto-targeting vs enemy captured neutral structures - Oil, Hospital, etc.
-
-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-
-**Unplugged Alpha, Release Upgrade full map pack for OpenRA(.zip):**
-
-https://www.dropbox.com/s/a6wjcgocn88eiv5/Unplugged
