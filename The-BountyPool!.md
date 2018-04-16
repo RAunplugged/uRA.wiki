@@ -1,5 +1,5 @@
-## Total $240,92
-* $40,92 - Twitch Revenue
+## Total $251,76
+* $51,76 - Twitch Revenue
 * $60,00 - YouTube leftover Revenue
 * $140,00 - BountySource refunds
 
