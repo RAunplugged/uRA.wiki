@@ -4,6 +4,11 @@ Good day, Commander, and welcome to the hub of Red Alert Unplugged, or uRA, a ga
 
 These pages provide oversight as to its general content, stated goals and the required process necessary to accomplish these goals. As a manifest it aims to aid both the curious and those looking to contribute towards the project in any particular way.
 
+### Alpha Release
+
+* [[Release Installers]]
+* [[Engine Update]]
+
 ### Goals and motivations
 
 * [[What is, and why is uRA?]]
