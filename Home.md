@@ -22,7 +22,7 @@ These pages provide oversight as to its general content, stated goals and the re
 * [[Engine]]
 
 ### Balancing
-* [[Changes post-playtest 1.7]]
+* [[Playtest 1.7 (Alpha release)]]
 * [[Playtest 1.8]]
 
 ### Contributing
