@@ -1,5 +1,9 @@
 [[Home]]
 
+**Alpha release**
+* [[Release installers]]
+* [[Engine update]]
+
 **Goals and motivations**
 * [[What is, and why is uRA?]]
 * [[Scripts, Features, Engine]]
