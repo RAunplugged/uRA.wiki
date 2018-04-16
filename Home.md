@@ -6,7 +6,7 @@ These pages provide oversight as to its general content, stated goals and the re
 
 ### Alpha Release
 
-* [[Release Installers]]
+* [[Release installers]]
 * [[Engine Update]]
 
 ### Goals and motivations
