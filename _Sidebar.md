@@ -1,7 +1,7 @@
 [[Home]]
 
 **Alpha release**
-* [[Release installers]]
+* [[Downloads]]
 * [[Engine update]]
 
 **Goals and motivations**
