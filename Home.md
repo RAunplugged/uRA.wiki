@@ -31,4 +31,4 @@ These pages provide oversight as to its general content, stated goals and the re
 
 ### Contact
 
-Feel free to visit [Red Alert Unplugged on Discord](https://discord.gg/KMWnrcB) or email the project owner at SoScared123@Gmail.com.
+Feel free to visit [Red Alert Unplugged on Discord](https://discord.gg/ZhwH52Y) or email the project owner at SoScared123@Gmail.com.
