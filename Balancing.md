@@ -21,4 +21,4 @@ Another important rule of thumb is for the author to seek solutions within exist
 By principle a change ought to be obvious as to its intent and effect, having it be demonstrable within a playtest session.
 Beyond that there's no real limit as to what the head of balance decides to focus on and put to practice.
 
-# Current Head of Balance: LorryDriver 
+### Current Head of Balance: LorryDriver 
