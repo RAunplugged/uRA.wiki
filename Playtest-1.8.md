@@ -27,7 +27,7 @@ Aimed for next Alpha version. Available with the master repository.
 * Cost: $1050, up from $850
 * HP: 500, up from 450
 * Damage vs Heavy: 180%, up from 140%
-* Bullet speed: 1024, up from 853
+* Bullet Speed: 1024, up from 853
 * Turret Speed: 4, down from 5
 
 **Heavy/Mammoth Tank**
@@ -38,6 +38,13 @@ Aimed for next Alpha version. Available with the master repository.
 **Longbow**
 * AG Missile Speed: 304, up from 256
 * AA Missile Speed: 424, up from 384
+
+###
+## Defensive Structures
+
+**Gun Turret**
+* Bullet Speed: 1024, up from 853
+* Power Cost: -30, down from -40
 
 ###
 ## Support Powers
