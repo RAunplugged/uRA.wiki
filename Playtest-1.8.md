@@ -19,9 +19,6 @@ Aimed for next Alpha version. Available with the master repository.
 
 # Values for Balancing 1.8.1
 
-**Generic Missile Speed**
-* 235, up from 213
-
 ###
 ## Vehicles
 
