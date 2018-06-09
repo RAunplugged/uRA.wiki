@@ -1,4 +1,4 @@
-Opens after the first RA Unplugged release.
+Opens after the first RA Unplugged Alpha release.
 
 # Points of interest
 ### Potential ground-breakers
