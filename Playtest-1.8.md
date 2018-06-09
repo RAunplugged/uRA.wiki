@@ -15,7 +15,7 @@ Aimed for next Alpha version. Available with the master repository.
 ### The danger zone
 * Allow medics/mechanics to keep a distance to enemy with attack orders. [#19](https://github.com/RAunplugged/uRA/issues/19)
 * Hijacker to capture vehicles in place of being crushed. [#28](https://github.com/RAunplugged/uRA/issues/28)
-* Flick off the Hijacker, add Thief to the Allies/French.
+* OR Flick off the Hijacker, add Thief to the Allies/French.
 
 # Values for Balancing 1.8.1
 
