@@ -39,8 +39,8 @@ Aimed for next Alpha version. Available with the master repository.
 ###
 ## Aircraft
 **Longbow**
-*AG Missile Speed: 304, up from 256
-*AA Missile Speed: 424, up from 384
+* AG Missile Speed: 304, up from 256
+* AA Missile Speed: 424, up from 384
 
 ###
 ## Support Powers
