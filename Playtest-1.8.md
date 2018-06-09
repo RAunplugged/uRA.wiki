@@ -33,6 +33,12 @@ Aimed for next Alpha version. Available with the master repository.
 * Damage vs Heavy, 130%. up from 125%
 
 ###
+## Aircraft
+**Longbow**
+*AG Missile Speed: 304, up from 256
+*AA Missile Speed: 424, up from 384
+
+###
 ## Support Powers
 
 **British Sniper Drop**
