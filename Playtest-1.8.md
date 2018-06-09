@@ -1,4 +1,4 @@
-Aimed for next Alpha version.
+Aimed for next Alpha version. Available with the master repository.
 
 # Points of interest
 ### Potential ground-breakers
@@ -18,8 +18,26 @@ Aimed for next Alpha version.
 * Flick off the Hijacker, add Thief to the Allies/French.
 
 # Values for Balancing 1.8.1
+
+###
+## Vehicles
+
+**Ballistics (Tank weapons)**
+
+**German Medium Tank**
+* Unique unit for Germany
+* Cost: $1050, up from $850
+* HP: 500, up from 450
+* Damage vs Heavy: +35%
+* Bullet speed: 1024, up from 853
+
 ###
 ## Support Powers
+
+**British Sniper Drop**
+* Available with the Helipad.
+* 4 minute charge time.
+
 **Chronoshift**
 * Duration: 16 seconds, down from 20.
 
