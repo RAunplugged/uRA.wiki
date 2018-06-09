@@ -31,6 +31,7 @@ Aimed for next Alpha version. Available with the master repository.
 * HP: 500, up from 450
 * Damage vs Heavy: 180%, up from 140%
 * Bullet speed: 1024, up from 853
+* Turret Speed: 4, down from 5
 
 **Heavy/Mammoth Tank**
 * Damage vs Heavy, 130%. up from 125%
