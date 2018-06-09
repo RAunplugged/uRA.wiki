@@ -1,4 +1,4 @@
-Opens after the first RA Unplugged Alpha release.
+Aimed for next Alpha version.
 
 # Points of interest
 ### Potential ground-breakers
@@ -6,7 +6,6 @@ Opens after the first RA Unplugged Alpha release.
 * Use Service Depot to purchase rank upgrades using its repair sequence. [#26](https://github.com/RAunplugged/uRA/issues/26)
 
 ### Quality of life
-* Mobile Gap Generator's ability to toggle on/off. [#10](https://github.com/RAunplugged/uRA/issues/10)
 * Crushing Sandbags slowing down vehicles. [#11](https://github.com/RAunplugged/uRA/issues/11)
 * Engineers to slowly repair structures. [#13](https://github.com/RAunplugged/uRA/issues/13)
 * Disallow prone infantry from shooting over sandbags. [#15](https://github.com/RAunplugged/uRA/issues/15)
@@ -16,3 +15,12 @@ Opens after the first RA Unplugged Alpha release.
 ### The danger zone
 * Allow medics/mechanics to keep a distance to enemy with attack orders. [#19](https://github.com/RAunplugged/uRA/issues/19)
 * Hijacker to capture vehicles in place of being crushed. [#28](https://github.com/RAunplugged/uRA/issues/28)
+* Flick off the Hijacker, add Thief to the Allies/French.
+
+# Values for Balancing 1.8.1
+###
+## Support Powers
+**Chronoshift**
+* Duration: 16 seconds, down from 20.
+
+Increases the chance for units being brought back home safe after a chrono assault.
