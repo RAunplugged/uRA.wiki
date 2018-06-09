@@ -22,14 +22,15 @@ Aimed for next Alpha version. Available with the master repository.
 ###
 ## Vehicles
 
-**Ballistics (Tank weapons)**
-
 **German Medium Tank**
 * Unique unit for Germany
 * Cost: $1050, up from $850
 * HP: 500, up from 450
-* Damage vs Heavy: +30%
+* Damage vs Heavy: 180%, up from 140%
 * Bullet speed: 1024, up from 853
+
+**Heavy/Mammoth Tank**
+* Damage vs Heavy, 130%. up from 125%
 
 ###
 ## Support Powers
