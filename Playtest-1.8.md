@@ -28,7 +28,7 @@ Aimed for next Alpha version. Available with the master repository.
 * Unique unit for Germany
 * Cost: $1050, up from $850
 * HP: 500, up from 450
-* Damage vs Heavy: +35%
+* Damage vs Heavy: +30%
 * Bullet speed: 1024, up from 853
 
 ###
