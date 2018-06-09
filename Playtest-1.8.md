@@ -36,7 +36,8 @@ Aimed for next Alpha version. Available with the master repository.
 ## Support Powers
 
 **British Sniper Drop**
-* Available with the Helipad.
+* Unique ability for England.
+* Available with the Radar Dome.
 * 4 minute charge time.
 
 **Chronoshift**
