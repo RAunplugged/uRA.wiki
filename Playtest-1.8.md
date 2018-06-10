@@ -20,6 +20,18 @@ Aimed for next Alpha version. Available with the master repository.
 # Values for Balancing 1.8.1
 
 ###
+## Infantry
+
+**Technician**
+* Damage: 2, up from 1
+
+**Spy**
+* Reload Time: 70, down from 80
+
+**British Spy**
+* Range: 6c0, up from 5c0
+
+###
 ## Vehicles
 
 **German Medium Tank**
@@ -58,3 +70,9 @@ Aimed for next Alpha version. Available with the master repository.
 * Duration: 16 seconds, down from 20.
 
 Increases the chance for units being brought back home safe after a chrono assault.
+
+###
+## Neutral Structures
+
+**Bridge**
+* Health: 800hp, down from 1000hp
