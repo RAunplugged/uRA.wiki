@@ -47,6 +47,6 @@ On paper, aircraft will likely take a lot more damage during games, making the S
 **MiG**
 * Speed: 235, up from 223
 
-The AA weapons of the Longbow and MiG has been modeled after CG420's AA tweaks on his own balance playtest maps which to his credit show some promise on implementing the feared AA MiGs vs Longbow/Hind/Yak. The MinRange 0c0 for the AA Longbow and Hind allows them to fire upon fast moving Yaks and MiGs crossing paths with Helicopters without looking awkward. Helicopters have a repulsion towards each other by default.
+The AA weapons and properties of the Longbow and MiG has been modeled after CG420's AA tweaks on his own balance playtest maps which to his credit show some promise on implementing the feared AA MiGs vs Longbow/Hind/Yak. The MinRange 0c0 for the AA Longbow and Hind allows them to fire upon fast moving Yaks and MiGs crossing paths with Helicopters without looking awkward. Helicopters have a repulsion towards each other by default.
 
 So this is where we start. From the get go it's worth noting the AA capability of the Hind and Yak are relatively weak, deal less damage to moving targets but might be used effectively in uneven numbers. The MiG/Longbow missiles also have to deal more with moving targets which when in retreat seem to have a good chance at evading missile hits. The whole dynamic is vast but if lucky, the setup may take RA's gameplay to a new level.
