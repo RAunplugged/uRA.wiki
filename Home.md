@@ -24,6 +24,7 @@ These pages provide oversight as to its general content, stated goals and the re
 ### Balancing
 * [[Playtest 1.7 (Alpha release)]]
 * [[Playtest 1.8]]
+* [[Rogue Aircraft AA Balancing]]
 
 ### Contributing
 * [[Getting involved]]
