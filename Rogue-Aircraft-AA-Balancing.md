@@ -1,10 +1,10 @@
-With ideas taken from the player community, we've put together a set of rules exploring RA's game play with AA capability with all of RA's air units. On the outset this attempt is as long-shot as can be, however, the reward of a potential successful implementation far outweighs the odds and so we dedicate a page on the project to this specific balancing goal.
+With ideas taken from the player community, we've put together a set of rules exploring RA's game play with AA capability with all of RA's air units. On the outset this attempt is as long-shot as can be, however, the potential reward outweigh the odds and if nothing else, tons of fun in the attempt!
 
 ## Concept
 
-Without question a proper AA dynamic for all aircraft would be a huge step up with the game-play value however historically any discussion regarding this point has been clouded with dismissal. Perhaps justifiably so as it has the potential to throw the game play balancing out the window. But what if? What if we were to stumble upon a rule-set that didn't interfere with the overall game balance and instead simply added a new level of game play? Air-to-air battle across 4 different aircraft?
+Without question a proper AA dynamic for all aircraft would be a huge step up with the game-play value however historically any discussion regarding this point has been clouded with dismissal. Justifiably so as it likely will throw the game play balancing out the window. But what if? What if we were to stumble upon a rule-set that did work and simply added a new level of game play? Air-to-air battle across 4 different aircraft!
 
-The following rules is the first step towards this attempt.
+The following rules is the first (and hopefully not last)step towards this attempt.
 
 ## New Rules
 
