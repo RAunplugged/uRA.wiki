@@ -36,7 +36,7 @@ On paper, aircraft will likely take a lot more damage during games, making the S
 
 **MiG MaverickAA**
 * Inherits values of Maverick
-* Damage: 25
+* Damage: 30
 * ReloadDelay: 104
 * Missile Speed: 304
 
