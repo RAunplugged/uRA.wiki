@@ -11,6 +11,7 @@ The following rules is the first step towards this attempt.
 **Aircraft now repairs on the Airfield/Helipad**
 * Helipad repairs 1 Hp per step (Service Depot: 10), interval 10 (Service Depot: 7)
 * Airfield repairs 1 Hp per step, interval 12
+
 On paper, aircraft will likely take a lot more damage during games, making the Service Depot air repair time wasting and impractical. The reason for the dramatically drop in repair speed are due to the low HP of aircraft in general. Soviet aircraft are also low HP compared to Allies aircraft and so receive a slightly longer repair speed to compensate.
 
 ## Weapons and adjustments
