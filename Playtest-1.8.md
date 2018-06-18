@@ -27,10 +27,11 @@ Aimed for next Alpha version. Available with the master repository.
 
 **Spy**
 * Reload Time: 70, down from 80
+* Range: 6c0, up from 5c0
 
 **British Spy**
 * Reload Time: 70, down from 80
-* Range: 6c0, up from 5c0
+* Range: 7c0, up from 5c0
 * Vision: 8c0, up from 6c0
 
 ###
