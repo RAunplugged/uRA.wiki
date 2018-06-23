@@ -37,6 +37,12 @@ Aimed for next Alpha version. Available with the master repository.
 ###
 ## Vehicles
 
+**T3 vehicle's standard vision: 9c256, up from 8c0
+
+**Ranger**
+Cost: $400, up from $500
+Because why not, would be fun to see use of more than 1 unit in the early game.
+
 **German Medium Tank**
 * Unique unit for Germany
 * Cost: $1050, up from $850
@@ -48,8 +54,14 @@ Aimed for next Alpha version. Available with the master repository.
 **Heavy/Mammoth Tank**
 * Damage vs Heavy, 130%. up from 125%
 
+**Mobile Radar Jammer + Mobile GAP Generator**
+* Cost: $1000, down from $1100 (custom build time duration = $850 value)
+
 ###
 ## Aircraft
+
+**Slow aircraft repair on Airfield/Helipad**
+
 **Longbow**
 * AG Missile Speed: 304, up from 256
 * AA Missile Speed: 424, up from 384
