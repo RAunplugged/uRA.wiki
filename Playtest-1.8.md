@@ -74,10 +74,10 @@ Aimed for next Alpha version. Available with the master repository.
 **MiG**
 * Speed: 235, up from 223
 
-** Anti-Air capability (Inherits AG Missile, MavericAG)
-** AA Missile Speed: 304
-** AA Damage: 35 and Damage Spread: 256
-** AA Reload Delay: 104
+**Anti-Air capability (Inherits AG Missile, MaverickAG)**
+* AA Missile Speed: 304
+* AA Damage: 35 and Damage Spread: 256
+* AA Reload Delay: 104
 
 ###
 ## Defensive Structures
