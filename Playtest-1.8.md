@@ -61,10 +61,10 @@ Aimed for next Alpha version. Available with the master repository.
 **Longbow**
 * Speed: 160, up from 149
 * Turn Speed: 5, up from 4
-**HellfireAG**
+* **HellfireAG**
 * Missile Speed: 304, up from 256
 * Burst Delay: 12, down from 14
-**HellfireAA**
+* **HellfireAA**
 * Damage: 30, down from 40 and Damage Spread: 256, up from 128
 * Missile Speed: 334, down from 384
 * Burst Delay: 8, down from 10
