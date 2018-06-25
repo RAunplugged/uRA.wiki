@@ -62,11 +62,11 @@ Aimed for next Alpha version. Available with the master repository.
 * Speed: 160, up from 149
 * Turn Speed: 5, up from 4
 
-***
-
+**Longbow AG**
 * Missile Speed: 304, up from 256
 * Burst Delay: 12, down from 14
-* **HellfireAA**
+
+**Longbow AA**
 * Damage: 30, down from 40 and Damage Spread: 256, up from 128
 * Missile Speed: 334, down from 384
 * Burst Delay: 8, down from 10
@@ -76,7 +76,7 @@ Aimed for next Alpha version. Available with the master repository.
 **MiG**
 * Speed: 235, up from 223
 
-**Anti-Air capability (Inherits AG Missile, MaverickAG)**
+**MiG Anti-Air capability (Inherits MaverickAG)**
 * AA Missile Speed: 304
 * AA Damage: 35 and Damage Spread: 256
 * AA Reload Delay: 104
