@@ -40,7 +40,7 @@ Aimed for next Alpha version. Available with the master repository.
 **T3 vehicle's standard vision: 9c256, up from 8c0
 
 **German Medium Tank**
-* Unique unit for Germany
+* Unique unit for Germany, replaces Medium Tank
 * Cost: $1050, up from $850
 * HP: 500, up from 450
 * Damage vs Heavy: 180%, up from 140%
