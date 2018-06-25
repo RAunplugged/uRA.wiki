@@ -39,10 +39,6 @@ Aimed for next Alpha version. Available with the master repository.
 
 **T3 vehicle's standard vision: 9c256, up from 8c0
 
-**Ranger**
-Cost: $400, up from $500
-Because why not, would be fun to see use of more than 1 unit in the early game.
-
 **German Medium Tank**
 * Unique unit for Germany
 * Cost: $1050, up from $850
