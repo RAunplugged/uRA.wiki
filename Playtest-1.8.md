@@ -53,6 +53,9 @@ Aimed for next Alpha version. Available with the master repository.
 **Mobile Radar Jammer + Mobile GAP Generator**
 * Cost: $1000, down from $1100 (custom build time duration = $850 value)
 
+**Chrono Tank**
+* Chronoshift Reload Delay: 175, down from 200
+
 ###
 ## Aircraft
 
