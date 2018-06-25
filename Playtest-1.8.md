@@ -61,15 +61,15 @@ Aimed for next Alpha version. Available with the master repository.
 **Longbow**
 * Speed: 160, up from 149
 * Turn Speed: 5, up from 4
-
-* AG Missile Speed: 304, up from 256
-* AG Burst Delay: 12, down from 14
-
-* AA Damage: 30, down from 40 and Damage Spread: 256, up from 128
-* AA Missile Speed: 334, down from 384
-* AA Burst Delay: 8, down from 10
-* AA Range Limit: 9c0, up from 7c0
-* AA Turn Rate: 5, down from 10 (faster)
+**HellfireAG**
+* Missile Speed: 304, up from 256
+* Burst Delay: 12, down from 14
+**HellfireAA**
+* Damage: 30, down from 40 and Damage Spread: 256, up from 128
+* Missile Speed: 334, down from 384
+* Burst Delay: 8, down from 10
+* Range Limit: 9c0, up from 7c0
+* Turn Rate: 5, down from 10 (faster)
 
 **MiG**
 * Speed: 235, up from 223
