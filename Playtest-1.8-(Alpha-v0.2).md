@@ -83,6 +83,9 @@ Aimed for next Alpha version. Available with the master repository.
 * Turn Rate: 5, down from 10 (faster)
 
 **MiG**
+
+* Ammo pool altered to 6, from 4 (Damage adjusted ~66%)
+
 * Speed: 235, up from 223
 
 **MiG Anti-Air capability (Inherits MaverickAG)**
