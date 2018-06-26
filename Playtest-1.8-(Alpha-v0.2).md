@@ -37,8 +37,9 @@ Aimed for next Alpha version. Available with the master repository.
 ###
 ## Vehicles
 
-**T3 vehicle standard vision: 9c256, up from 8c0
-**T3 vehicle standard build-time modifier -20%
+**T3 vehicle standard vision: 9c256, up from 8c0**
+
+**T3 vehicle standard build-time modifier -20%**
 
 **German Medium Tank**
 * Unique unit for Germany, replaces Medium Tank
@@ -63,7 +64,7 @@ Aimed for next Alpha version. Available with the master repository.
 ###
 ## Aircraft
 
-**T3 aircraft standard build-time modifier -20%
+**T3 aircraft standard build-time modifier -20%**
 
 **Slow aircraft repair on Airfield/Helipad**
 
@@ -96,7 +97,7 @@ Aimed for next Alpha version. Available with the master repository.
 ###
 ## Naval
 
-**T3 naval standard build-time modifier -20%
+**T3 naval standard build-time modifier -20%**
 
 ###
 ## Defensive Structures
