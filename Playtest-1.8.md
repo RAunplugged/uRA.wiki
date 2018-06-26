@@ -1,7 +1,7 @@
 Aimed for next Alpha version. Available with the master repository.
 
 # Points of interest
-### Potential ground-breakers
+### Potential game changers
 * Veterancy to deliver different bonuses per faction and/or per unit. [#25](https://github.com/RAunplugged/uRA/issues/25)
 * Use Service Depot to purchase rank upgrades using its repair sequence. [#26](https://github.com/RAunplugged/uRA/issues/26)
 
@@ -12,7 +12,7 @@ Aimed for next Alpha version. Available with the master repository.
 * Allow spies to reveal fake structures without being consumed. [#29](https://github.com/RAunplugged/uRA/issues/29)
 * Iron Curtain to trigger weapon MADTankDetonate. [#39](https://github.com/RAunplugged/uRA/issues/39)
 
-### The Danger Zone
+### The Speculative Zone
 * Allow medics/mechanics to keep a distance to enemy with attack orders. [#19](https://github.com/RAunplugged/uRA/issues/19)
 * Hijacker to capture vehicles in place of being crushed. [#28](https://github.com/RAunplugged/uRA/issues/28)
 * OR Flick off the Hijacker, add Thief to the Allies/French.
