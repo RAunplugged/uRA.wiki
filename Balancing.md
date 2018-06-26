@@ -4,8 +4,6 @@ Described as the spearhead of the mod project, balancing delivers the impact of 
 
 Branching off the Red Alert mod for OpenRA, RA: Unplugged differs with its parent project, at least for starters, on the level of game rules. OpenRA introducing smart targeting vs buildings (units ignore enemy structures) altered the balance of strength between units and structures, allowing units to move through an enemy base with much reduced effort. At least for RA, scaling the game towards zone-of-control unit blobs had the unfortunate effect of emphasizing macro to the point of absorbing the character and use of the individual unit or unit groups.
 
-Arguably, this has dampened the effect of further balancing, requiring more forceful measures to alter the game balance towards a wanted effect. In practice, given changes are strongly scrutinized and often resisted by an active playing community, the end result is likely a lack of meaningful balance development and possibly stagnation.
-
 Beyond reverting smart targeting, RA Unplugged has been intently playtested with additional changes with aim of further contrasting unit strengths towards their designated uses. The opportunity to publicly expose the rule changes on modded playtest maps early 2018 had the fortunate effect of being able to prove its case past the heated public discussions and theory-crafting (leaving the prospects of RA: Unplugged depend on its [features](https://github.com/RAunplugged/uRA/wiki/The-Great-Work)).
 
 ### Balance Strategy
