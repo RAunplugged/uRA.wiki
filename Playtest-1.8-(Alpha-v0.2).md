@@ -95,7 +95,7 @@ Aimed for next Alpha version. Available with the master repository.
 * AA Reload Delay: 104
 
 **Chinook**
-Cost: $850, down from $900
+* Cost: $850, down from $900
 
 ###
 ## Naval
