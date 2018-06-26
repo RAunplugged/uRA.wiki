@@ -37,7 +37,8 @@ Aimed for next Alpha version. Available with the master repository.
 ###
 ## Vehicles
 
-**T3 vehicle's standard vision: 9c256, up from 8c0
+**T3 vehicle standard vision: 9c256, up from 8c0
+**T3 vehicle standard build-time modifier -20%
 
 **German Medium Tank**
 * Unique unit for Germany, replaces Medium Tank
@@ -51,13 +52,18 @@ Aimed for next Alpha version. Available with the master repository.
 * Damage vs Heavy, 130%. up from 125%
 
 **Mobile Radar Jammer + Mobile GAP Generator**
-* Cost: $1000, down from $1100 (custom build time duration = $850 value)
+* Cost: $1050, down from $1100
 
 **Chrono Tank**
 * Chronoshift Reload Delay: 175, down from 200
 
+**Mammoth KV-8**
+* AT Tusk Damage: 110% vs Heavy, up from 100%
+
 ###
 ## Aircraft
+
+**T3 aircraft standard build-time modifier -20%
 
 **Slow aircraft repair on Airfield/Helipad**
 
@@ -83,6 +89,11 @@ Aimed for next Alpha version. Available with the master repository.
 * AA Missile Speed: 304
 * AA Damage: 35 and Damage Spread: 256
 * AA Reload Delay: 104
+
+###
+## Naval
+
+**T3 naval standard build-time modifier -20%
 
 ###
 ## Defensive Structures
