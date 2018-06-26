@@ -17,7 +17,7 @@
 
 **Balancing**
 * [[Playtest 1.7 (Alpha release)]]
-* [[Playtest 1.8]]
+* [[Playtest 1.8 (Alpha v0.2)]]
 
 **Contributing**
 * [[Getting involved]]
