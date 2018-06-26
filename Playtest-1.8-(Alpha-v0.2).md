@@ -89,10 +89,13 @@ Aimed for next Alpha version. Available with the master repository.
 
 * Speed: 235, up from 223
 
-**MiG Anti-Air capability (Inherits MaverickAG)**
+**MiG AA (Inherits MaverickAG)**
 * AA Missile Speed: 304
 * AA Damage: 35 and Damage Spread: 256
 * AA Reload Delay: 104
+
+**Chinook**
+Cost: $850, down from $900
 
 ###
 ## Naval
