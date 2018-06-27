@@ -43,11 +43,11 @@ Aimed for next Alpha version. Available with the master repository.
 
 **German Medium Tank**
 * Unique unit for Germany, replaces Medium Tank
-* Cost: $1050, up from $850
-* HP: 500, up from 450
-* Damage vs Heavy: 180%, up from 140%
-* Bullet Speed: 1024, up from 853
-* Turret Speed: 4, down from 5
+* Cost: $1050, default $850
+* HP: 500, default 450
+* Damage vs Heavy: 180%, default 140%
+* Bullet Speed: 1024, default 853
+* Turret Speed: 4, default 5
 
 **Heavy/Mammoth Tank**
 * Damage vs Heavy, 130%. up from 125%
