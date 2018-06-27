@@ -96,6 +96,7 @@ Aimed for next Alpha version. Available with the master repository.
 
 **Chinook**
 * Cost: $850, down from $900
+* Speed: 136, up from 124
 
 ###
 ## Naval
