@@ -41,6 +41,14 @@ Aimed for next Alpha version. Available with the master repository.
 
 **T3 vehicle standard build-time modifier -20%**
 
+**Jeep**
+* Cost: $400
+* IFV AG/AA Missile Damage: +10%
+* IFV Mecic/Mechanic Effect: +25%
+
+**Light Tank**
+* Vision: 7c256, up from 6c0
+
 **German Medium Tank**
 * Unique unit for Germany, replaces Medium Tank
 * Cost: $1050, default $850
