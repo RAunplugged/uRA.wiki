@@ -18,3 +18,22 @@ Another important rule of thumb is for the author to seek solutions within exist
 
 By principle a change ought to be obvious as to its intent and effect, having it be demonstrable within a playtest session.
 Beyond that there's no real limit as to what the head of balance decides to focus on and put to practice.
+
+
+
+# General notes - Points of interest
+### Potential game changers
+* Veterancy to deliver different bonuses per faction and/or per unit. [#25](https://github.com/RAunplugged/uRA/issues/25)
+* Use Service Depot to purchase rank upgrades using its repair sequence. [#26](https://github.com/RAunplugged/uRA/issues/26)
+
+### Quality of life
+* Crushing Sandbags slowing down vehicles. [#11](https://github.com/RAunplugged/uRA/issues/11)
+* Engineers to slowly repair structures. [#13](https://github.com/RAunplugged/uRA/issues/13)
+* Disallow prone infantry from shooting over sandbags. [#15](https://github.com/RAunplugged/uRA/issues/15)
+* Allow spies to reveal fake structures without being consumed. [#29](https://github.com/RAunplugged/uRA/issues/29)
+* Iron Curtain to trigger weapon MADTankDetonate. [#39](https://github.com/RAunplugged/uRA/issues/39)
+
+### The Speculative Zone
+* Allow medics/mechanics to keep a distance to enemy with attack orders. [#19](https://github.com/RAunplugged/uRA/issues/19)
+* Hijacker to capture vehicles in place of being crushed. [#28](https://github.com/RAunplugged/uRA/issues/28)
+* OR Flick off the Hijacker, add Thief to the Allies/French.
