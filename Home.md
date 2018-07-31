@@ -7,7 +7,7 @@ These pages provide oversight as to its general content, stated goals and the re
 ### Alpha Release
 
 * [[Downloads]]
-* [[Engine Update]] (outdated)
+* [[Engine Update]] (outdated per July.31.2018)
 
 ### Goals and motivations
 
