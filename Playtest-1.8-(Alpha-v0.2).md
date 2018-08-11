@@ -49,6 +49,7 @@ Added in addition to the previous changes (Playtest 1.7)
 * Cost: $1050, down from $1100
 
 **Mobile GAP Generator**
+* Cost: $1050, down from $1100
 * Gap effect: 8c0, up from 7c256
 
 **Chrono Tank**
