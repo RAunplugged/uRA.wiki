@@ -24,6 +24,8 @@ Added in addition to the previous changes (Playtest 1.7)
 
 **T3 vehicle standard build-time modifier -20%**
 
+**Tank Ballistics Damage vs Wood: 90%, up from 75% 
+
 **Jeep**
 * Cost: $400
 * IFV AG/AA Missile Damage: +10%
@@ -43,8 +45,11 @@ Added in addition to the previous changes (Playtest 1.7)
 **Heavy/Mammoth Tank**
 * Damage vs Heavy, 130%. up from 125%
 
-**Mobile Radar Jammer + Mobile GAP Generator**
+**Mobile Radar Jammer**
 * Cost: $1050, down from $1100
+
+**Mobile GAP Generator**
+* Gap effect: 8c0, up from 7c256
 
 **Chrono Tank**
 * Chronoshift Reload Delay: 175, down from 200
