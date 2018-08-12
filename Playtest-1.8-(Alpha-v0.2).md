@@ -111,6 +111,8 @@ Added in addition to the previous changes (Playtest 1.7)
 * Vision Range: 6c0, down from 8c0
 * Weapons' Range: 6c0, down from 7c0
 
+**Flame Turret**
+* Vision Range: 6c0, down from 8c0
 
 ###
 ## Support Powers
