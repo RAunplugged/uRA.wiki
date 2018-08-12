@@ -107,6 +107,11 @@ Added in addition to the previous changes (Playtest 1.7)
 * Bullet Speed: 1024, up from 853
 * Power Cost: -30, down from -40
 
+**Pillbox/Camo.Pillbox** (with v0.24)
+* Vision Range: 6c0, down from 8c0
+* Weapons' Range: 6c0, down from 7c0
+
+
 ###
 ## Support Powers
 
