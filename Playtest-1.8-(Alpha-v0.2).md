@@ -24,8 +24,6 @@ Added in addition to the previous changes (Playtest 1.7)
 
 **T3 vehicle standard build-time modifier -20%**
 
-**Tank Ballistics Damage vs Wood: 90%, up from 75% 
-
 **Jeep**
 * Cost: $400
 * IFV AG/AA Missile Damage: +10%
