@@ -2,7 +2,7 @@
 
 * Windows installer: [link](https://github.com/RAunplugged/uRA/releases/download/v0-24/RedAlertUnplugged-v0-24.exe)
 * MacOS .zip: [link](https://github.com/RAunplugged/uRA/releases/download/v0-24/RedAlertUnplugged-v0-24.AppImage)
-* Linux installer: [link](https://github.com/RAunplugged/uRA/releases/download/v0-23/RedAlertUnplugged-v0-23.AppImage)
+* Linux installer: [link](https://github.com/RAunplugged/uRA/releases/download/v0-23/RedAlertUnplugged-v0-24.AppImage)
 * Winportable: [link](https://github.com/RAunplugged/uRA/releases/download/v0-24/RedAlertUnplugged-v0-24-winportable.zip)
 
 Source code and info: https://github.com/RAunplugged/uRA/releases/tag/v0-24
