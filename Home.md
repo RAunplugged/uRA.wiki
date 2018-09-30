@@ -25,7 +25,7 @@ These pages provide oversight as to its general content, stated goals and the re
 * [[Playtest 1.7 (Alpha release)]]
 * [[Playtest 1.8 (Alpha v0.23)]]
 
-### Full Changelog (temporary)
+### Changelog (temporary)
 * [[Alpha v0.24 - v0.26]]
 
 ### Contributing
