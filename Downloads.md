@@ -7,7 +7,7 @@
 
 Source code and info: https://github.com/RAunplugged/uRA/releases/tag/v0.25
 
-### Red Alert: Unplugged v0.26 Alpha, noticeable changes:
+###  v0.26 Alpha, noticeable changes:
 
 * Changed country name 'England' to 'Britain'
 * Fixed FlyCircleOnIdle trait (Hotkey 'S' set Planes on idle).
