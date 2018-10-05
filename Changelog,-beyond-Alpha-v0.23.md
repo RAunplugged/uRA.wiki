@@ -33,6 +33,6 @@ Temporary placement until we restructure the project documentation page.
 * Misc tweaks and fixes
 
 ###
-## Alpha v0.26:
+## Alpha v0.27:
 * Began rework of the game's default UI
 * Misc fixes
