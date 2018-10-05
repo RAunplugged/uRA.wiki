@@ -31,3 +31,8 @@ Temporary placement until we restructure the project documentation page.
 * Added 'Refresh' button to the map selector.
 * Added Project Credit section
 * Misc tweaks and fixes
+
+###
+## Alpha v0.26:
+* Began rework of the game's default UI
+* Misc fixes
