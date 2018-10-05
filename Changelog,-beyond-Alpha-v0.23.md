@@ -6,23 +6,16 @@ Temporary placement until we restructure the project documentation page.
 ###
 ## Alpha v0.24:
 * Updated with the latest OpenRA engine.
-
 * Minor tweaks and balancing.
-
 * Added new bot categories.
 
 ###
 ## Alpha v0.25:
 * Updated with the latest OpenRA engine.
-
 * Sorted and reorganized yaml in /weapons and /rules.
-
 * Polished Bot Categories - Easy, Normal, Hard, Brutal + Naval, Naval Hard.
-
 * Standardized unit/structure range values (Wiki documentation WIP).
-
 * Added hidden bonus tech units (Wiki documentation WIP).
-
 * Misc tweaks and balance changes (Wiki documentation WIP).
 
 
