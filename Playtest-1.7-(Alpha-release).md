@@ -47,7 +47,7 @@ Not the most radical change although the British Spy with its improved health (v
 
 As outlined further below the Phase Transport will have more wiggle room with a standardized and less bloated cloak detection with structures + a slight Phase Transport buff.
 
-**Ranger** - IFV/Garrison code by Grayon Dilach
+**Ranger** - IFV/Garrison code by Graion Dilach
 * Gaining armament traits with various infantry garrisons:
 
 > Rifleman: Damage modifier for Ranger, +25%
