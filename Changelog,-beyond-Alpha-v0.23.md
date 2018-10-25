@@ -63,6 +63,7 @@ Temporary placement until we restructure the project documentation page.
 * Unit veterancy globally visible.
 * Tanks/Ships gain experience twice as fast.
 * Altered Veterancy levels:
+
 LVL 1:
 - Firepower +10%
 
