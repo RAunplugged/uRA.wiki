@@ -54,3 +54,30 @@ Temporary placement until we restructure the project documentation page.
 * Polished Menus/In-game UI.
 * Released Allies infiltration tech vs Soviets.
 * Added 'upgraded' tag to infiltration tech/production buildings.
+
+###
+## Alpha v0.30:
+* Updated Engine Fork.
+* Added MustaphaTR's RenderMapPreview Trait.
+* Increased German Medium Tank Damage vs None (+20%), Light (+10%), Concrete (+50%)
+* Unit veterancy globally visible.
+* Tanks/Ships gain experience twice as fast.
+* Altered Veterancy levels:
+LVL 1:
+- Firepower +10%
+
+LVL 2:
+- Firepower +20%
+- Health +20% (Selfheal up to 50%)
+
+LVL 3:
+- Firepower +30%
+- Health +30% (Selfheal up to 75%)
+- Speed +15%
+- Range +15%
+
+LVL 4:
+- Firepower +40%, ReloadDelay -20%
+- Health +40% (Selfheal up to 100%)
+- Speed +30%
+- Range +15%
