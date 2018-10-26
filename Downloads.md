@@ -1,4 +1,4 @@
-## Red Alert: Unplugged v0.29 Alpha
+## Red Alert: Unplugged v0.30 Alpha
 
 * Windows installer: [link](https://github.com/RAunplugged/uRA/releases/download/v0.30/RedAlertUnplugged-v0.30.exe)
 * MacOS .zip: [link](https://github.com/RAunplugged/uRA/releases/download/v0.30/RedAlertUnplugged-v0.30-macOS.zip)
