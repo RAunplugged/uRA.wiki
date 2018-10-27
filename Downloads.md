@@ -5,7 +5,7 @@
 * Linux installer: [link](https://github.com/RAunplugged/uRA/releases/download/v0.30/RedAlertUnplugged-v0.30.AppImage)
 * Winportable: [link](https://github.com/RAunplugged/uRA/releases/download/v0.30/RedAlertUnplugged-v0.30-winportable.zip)
 
-Source code and info: https://github.com/RAunplugged/uRA/releases/tag/v0.29
+Source code and info: https://github.com/RAunplugged/uRA/releases/tag/v0.30
 
 #
 ###  v0.30 Alpha, noticeable changes:
