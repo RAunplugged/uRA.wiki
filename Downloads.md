@@ -8,7 +8,7 @@
 Source code and info: https://github.com/RAunplugged/uRA/releases/tag/v0.31
 
 #
-### Alpha v0.31:
+### v0.31 Alpha, noticeable changes:
 * Added engineer crash fix to engine fork.
 * Polished Map Preview Rendering.
 
