@@ -1,11 +1,16 @@
 ## Red Alert: Unplugged v0.30 Alpha
 
-* Windows installer: [link](https://github.com/RAunplugged/uRA/releases/download/v0.30/RedAlertUnplugged-v0.30.exe)
-* MacOS .zip: [link](https://github.com/RAunplugged/uRA/releases/download/v0.30/RedAlertUnplugged-v0.30-macOS.zip)
-* Linux installer: [link](https://github.com/RAunplugged/uRA/releases/download/v0.30/RedAlertUnplugged-v0.30.AppImage)
-* Winportable: [link](https://github.com/RAunplugged/uRA/releases/download/v0.30/RedAlertUnplugged-v0.30-winportable.zip)
+* Windows installer: [link](https://github.com/RAunplugged/uRA/releases/download/v0.31/RedAlertUnplugged-v0.31.exe)
+* MacOS .zip: [link](https://github.com/RAunplugged/uRA/releases/download/v0.31/RedAlertUnplugged-v0.31-macOS.zip)
+* Linux installer: [link](https://github.com/RAunplugged/uRA/releases/download/v0.31/RedAlertUnplugged-v0.31.AppImage)
+* Winportable: [link](https://github.com/RAunplugged/uRA/releases/download/v0.31/RedAlertUnplugged-v0.31-winportable.zip)
 
-Source code and info: https://github.com/RAunplugged/uRA/releases/tag/v0.30
+Source code and info: https://github.com/RAunplugged/uRA/releases/tag/v0.31
+
+###
+## Alpha v0.31:
+* Added engineer crash fix to engine fork.
+* Polished Map Preview Rendering.
 
 #
 ###  v0.30 Alpha, noticeable changes:
