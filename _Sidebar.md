@@ -20,7 +20,7 @@
 * [[Playtest 1.8 (Alpha v0.23)]]
 
 ### Changelog (temporary)
-* [[Alpha v0.24 - v0.26]]
+* [[Changelog, beyond Alpha v0.23]]
 
 **Contributing**
 * [[Getting involved]]
