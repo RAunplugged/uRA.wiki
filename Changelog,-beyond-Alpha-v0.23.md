@@ -82,3 +82,8 @@ LVL 4:
 - Health +40% (Selfheal up to 100%)
 - Speed +30%
 - Range +15%
+
+###
+## Alpha v0.31:
+* Added engineer crash fix to engine fork.
+* Polished Map Preview Rendering.
