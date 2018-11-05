@@ -12,7 +12,7 @@ Source code and info: https://github.com/RAunplugged/uRA/releases/tag/v0.32
 * Updated mod and engine fork with OpenRA bleed.
 * Sniper, Machine Gunner, Grenade Launcher:
 Available with Spy infiltration with enemy Barracks.
-* Introducing German Tank Destroyer (by Noose/MustaphaTR):
+* Introducing German Tank Destroyer (by Nooze/MustaphaTR):
 Available with Spy infiltration of Service Depot.
 * German Medium Tank:
 Health: 450HP, down from 500HP (same as Medium Tank)
