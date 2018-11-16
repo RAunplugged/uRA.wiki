@@ -1,31 +1,41 @@
-## Red Alert: Unplugged v0.32 Alpha
+## Red Alert: Unplugged v0.33 Alpha
 
-* Windows installer: [link](https://github.com/RAunplugged/uRA/releases/download/v0.32/RedAlertUnplugged-v0.32.exe)
-* MacOS .zip: [link](https://github.com/RAunplugged/uRA/releases/download/v0.32/RedAlertUnplugged-v0.32-macOS.zip)
-* Linux installer: [link](https://github.com/RAunplugged/uRA/releases/download/v0.32/RedAlertUnplugged-v0.32.AppImage)
-* Winportable: [link](https://github.com/RAunplugged/uRA/releases/download/v0.32/RedAlertUnplugged-v0.32-winportable.zip)
+* Windows installer: [link](https://github.com/RAunplugged/uRA/releases/download/v0.33/RedAlertUnplugged-v0.33.exe)
+* MacOS .zip: [link](https://github.com/RAunplugged/uRA/releases/download/v0.33/RedAlertUnplugged-v0.33-macOS.zip)
+* Linux installer: [link](https://github.com/RAunplugged/uRA/releases/download/v0.33/RedAlertUnplugged-v0.33.AppImage)
+* Winportable: [link](https://github.com/RAunplugged/uRA/releases/download/v0.33/RedAlertUnplugged-v0.33-winportable.zip)
 
-Source code and info: https://github.com/RAunplugged/uRA/releases/tag/v0.32
+Source code and info: https://github.com/RAunplugged/uRA/releases/tag/v0.33
 
 #
-### v0.32 Alpha, noticeable changes:
-* Updated mod and engine fork with OpenRA bleed.
-* Sniper, Machine Gunner, Grenade Launcher:
-Available with Spy infiltration with enemy Barracks.
-* Introducing German Tank Destroyer (by Nooze/MustaphaTR):
-Available with Spy infiltration of Service Depot.
-* German Medium Tank:
-Health: 450HP, down from 500HP (same as Medium Tank)
-Damage vs None: 40, down from 50 (originally 30)
-* Medics:
-Selfheal up to 75%, same rate as with Hospital Heal.
-* Mammoth KV-8
-Health: 900HP, up from 800HP (Same as Mammoth Tank)
-* AAGun:
-Turnspeed: 13, down 15
-* MGG Shroud Generation deployed by default.
-* 50% experience gain bonus for aircraft.
-* Fixed misplacement of V2 palette position.
-* Misc. fixes.
+### v0.33 Alpha, noticeable changes:
+* **Updated engine fork (bots in team games fixed)**.
+
+* **Tank Destroyer (Germany)**:
+Available with Tech Center
+Cost: 1350
+Speed: 71
+Turn Speed: 3
+Damage: 120 (vs None: 10%, Wood: 30%, Light: 200%, Heavy: 200%)
+Range: 8c0 (same as Gun Turret)
+Inaccuracy: 1c0
+Reload Delay: 100
+
+* **Phase Transport (Britain)**:
+Changed armor from Light to Heavy
+Health: 250HP, down from 300HP
+
+* **Mobile Gap Generator (France)**:
+Health: 250HP, up from 220HP
+
+* **Mobile Radar Jammer**:
+Health: 250HP, up from 220HP
+
+* **Chrono Tank**:
+Available with all Allies factions
+
+* **British Intel Drop**:
+Delivers 2 spies + 1 sniper anywhere on the map.
+Time interval: 5 minutes, up from 4.
 
 Full changelog available at: https://github.com/RAunplugged/uRA/wiki
