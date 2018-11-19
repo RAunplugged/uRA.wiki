@@ -108,3 +108,34 @@ Turnspeed: 13, down 15
 * 50% experience gain bonus for aircraft.
 * Fixed misplacement of V2 palette position.
 * Misc. fixes.
+
+#
+### Alpha v0.33:
+* **Updated engine fork (bots in team games fixed)**.
+
+* **Tank Destroyer (Germany)**:
+Available with Tech Center
+Cost: 1350
+Speed: 71
+Turn Speed: 3
+Damage: 120 (vs None: 10%, Wood: 30%, Light: 200%, Heavy: 200%)
+Range: 8c0 (same as Gun Turret)
+Inaccuracy: 1c0
+Reload Delay: 100
+
+* **Phase Transport (Britain)**:
+Changed armor from Light to Heavy
+Health: 250HP, down from 300HP
+
+* **Mobile Gap Generator (France)**:
+Health: 250HP, up from 220HP
+
+* **Mobile Radar Jammer**:
+Health: 250HP, up from 220HP
+
+* **Chrono Tank**:
+Available with all Allies factions
+
+* **British Intel Drop**:
+Delivers 2 spies + 1 sniper anywhere on the map.
+Time interval: 5 minutes, up from 4.
