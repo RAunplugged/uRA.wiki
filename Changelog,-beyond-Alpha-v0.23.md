@@ -109,8 +109,8 @@ Turnspeed: 13, down 15
 * Fixed misplacement of V2 palette position.
 * Misc. fixes.
 
-#
-### Alpha v0.33:
+###
+## Alpha v0.33:
 * **Updated engine fork (bots in team games fixed)**.
 
 * **Tank Destroyer (Germany)**:
