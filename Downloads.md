@@ -54,7 +54,9 @@ Upgrades corresponds with Allies' Spy infiltration bonuses.
 - Lvl 3: Cost $1500 (Requires SD + Tech Center)
 
 **Light Vehicle Veterancy, Soviet (War Factory)** - Flak Track, APC
+
 Lvl 1: Cost: $500
+
 Lvl 2: Cost: $750 (Requires Service Depot)
 Lvl 3: Cost $1000 (Requires SD + Tech Center)
 
