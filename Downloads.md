@@ -68,7 +68,7 @@ Upgrades corresponds with Allies' Spy infiltration bonuses.
 - Lvl 2: Cost $1000
 
 **Unit Unlocks**
-- Sniper (BRT), MachineGunner (GER), Grenade Launcher (FRA): Cost $750 (Requires Radar Dome)
+- Sniper (BRT)/MachineGunner (GER)/Grenade Launcher (FRA): Cost $750 (Requires Radar Dome)
 - Tank Destroyer (GER): Cost $1000 (Requires Service Depot)
 
 Full changelog available at: https://github.com/RAunplugged/uRA/wiki
