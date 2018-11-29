@@ -22,10 +22,10 @@ Unit unlocks for newly added Allies units:
 
 **Tweaked Veterancy Bonuses:**
 
-Lvl 1: Health +10%, Firepower +10%
-Lvl 2: Health +20%, Firepower +20%
-Lvl 3: Health +30%, Firepower +30%, Range +15%, Speed +15%, Self-heal 50%
-LvL 4: Health +40%, Firepower +40%, Range +15%, Speed +30%, Self-heal 100%, Reload Delay -20%
+- Lvl 1: Health +10%, Firepower +10%
+- Lvl 2: Health +20%, Firepower +20%
+- Lvl 3: Health +30%, Firepower +30%, Range +15%, Speed +15%, Self-heal 50%
+- LvL 4: Health +40%, Firepower +40%, Range +15%, Speed +30%, Self-heal 100%, Reload Delay -20%
 
 **Medium Tank/German Medium Tank:**
 Damage vs Heavy: 130/170, down from 140/180
@@ -45,13 +45,13 @@ Upgrade production time/cost at 2,5x slower than default. $1000 worth of product
 Upgrades corresponds with Allies' Spy infiltration bonuses. 
 
 **Infantry Veterancy (Barracks)**
-Lvl 1: Cost $1500
-Lvl 2: Cost $2000 (Requires Tech Center)
+- Lvl 1: Cost $1500
+- Lvl 2: Cost $2000 (Requires Tech Center)
 
 **Light Vehicle Veterancy, Allies (War Factory)** - Ranger, Light Tank
-Lvl 1: Cost: $750
-Lvl 2: Cost: $1000 (Requires Service Depot)
-Lvl 3: Cost $1500 (Requires SD + Tech Center)
+- Lvl 1: Cost: $750
+- Lvl 2: Cost: $1000 (Requires Service Depot)
+- Lvl 3: Cost $1500 (Requires SD + Tech Center)
 
 **Light Vehicle Veterancy, Soviet (War Factory)** - Flak Track, APC
 Lvl 1: Cost: $500
