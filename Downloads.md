@@ -15,10 +15,10 @@ Source code and info: https://github.com/RAunplugged/uRA/releases/tag/v0.34
 Allies/Soviet veterancy upgrades available for basic units.
 
 Unit unlocks for newly added Allies units:
- Sniper (Britain)
- Machine Gunner (Germany)
- Grenade Launcher (France)
- Tank Destroyer (Germany)
+ - Sniper (Britain)
+ - Machine Gunner (Germany)
+ - Grenade Launcher (France)
+ - Tank Destroyer (Germany)
 
 **Tweaked Veterancy Bonuses:**
 
