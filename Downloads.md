@@ -1,11 +1,11 @@
-## Red Alert: Unplugged v0.33 Alpha
+## Red Alert: Unplugged v0.34 Alpha
 
-* Windows installer: [link](https://github.com/RAunplugged/uRA/releases/download/v0.33/RedAlertUnplugged-v0.33.exe)
-* MacOS .zip: [link](https://github.com/RAunplugged/uRA/releases/download/v0.33/RedAlertUnplugged-v0.33-macOS.zip)
-* Linux installer: [link](https://github.com/RAunplugged/uRA/releases/download/v0.33/RedAlertUnplugged-v0.33.AppImage)
-* Winportable: [link](https://github.com/RAunplugged/uRA/releases/download/v0.33/RedAlertUnplugged-v0.33-winportable.zip)
+* Windows installer: [link](https://github.com/RAunplugged/uRA/releases/download/v0.34/RedAlertUnplugged-v0.34.exe)
+* MacOS .zip: [link](https://github.com/RAunplugged/uRA/releases/download/v0.34/RedAlertUnplugged-v0.34-macOS.zip)
+* Linux installer: [link](https://github.com/RAunplugged/uRA/releases/download/v0.34/RedAlertUnplugged-v0.34.AppImage)
+* Winportable: [link](https://github.com/RAunplugged/uRA/releases/download/v0.34/RedAlertUnplugged-v0.34-winportable.zip)
 
-Source code and info: https://github.com/RAunplugged/uRA/releases/tag/v0.33
+Source code and info: https://github.com/RAunplugged/uRA/releases/tag/v0.34
 
 #
 ### v0.33 Alpha, noticeable changes:
