@@ -55,21 +55,20 @@ Upgrades corresponds with Allies' Spy infiltration bonuses.
 
 **Light Vehicle Veterancy, Soviet (War Factory)** - Flak Track, APC
 
-Lvl 1: Cost: $500
-
-Lvl 2: Cost: $750 (Requires Service Depot)
-Lvl 3: Cost $1000 (Requires SD + Tech Center)
+- Lvl 1: Cost: $500
+- Lvl 2: Cost: $750 (Requires Service Depot)
+- Lvl 3: Cost $1000 (Requires SD + Tech Center)
 
 **Medium/Heavy Tank Veterancy (WF + Service Depot)**
-Lvl 1: Cost $750
-Lvl 2: Cost $1000 (Requires Tech Center)
+- Lvl 1: Cost $750
+- Lvl 2: Cost $1000 (Requires Tech Center)
 
 **Artillery/V2 (WF + Radar Dome)**
-Lvl 1: Cost $750
-Lvl 2: Cost $1000
+- Lvl 1: Cost $750
+- Lvl 2: Cost $1000
 
 **Unit Unlocks**
-Sniper (BRT), MachineGunner (GER), Grenade Launcher (FRA): Cost $750 (Requires Radar Dome)
-Tank Destroyer (GER): Cost $1000 (Requires Service Depot)
+- Sniper (BRT), MachineGunner (GER), Grenade Launcher (FRA): Cost $750 (Requires Radar Dome)
+- Tank Destroyer (GER): Cost $1000 (Requires Service Depot)
 
 Full changelog available at: https://github.com/RAunplugged/uRA/wiki
