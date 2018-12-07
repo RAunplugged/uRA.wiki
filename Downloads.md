@@ -29,16 +29,16 @@ Source code and info: https://github.com/RAunplugged/uRA/releases/tag/v0.35
 Check out previous version for more detailed description of the feature: https://github.com/RAunplugged/uRA/releases/tag/v0.34
 
 **Unit Unlocks - all cost $750**
-Sniper (Britain), MachineGunner (Germany), Grenade Launcher (France) - Requires Radar Dome
-Tank Destroyer (Germany) - Requires Service Depot
+- Sniper (Britain), MachineGunner (Germany), Grenade Launcher (France) - Requires Radar Dome
+- Tank Destroyer (Germany) - Requires Service Depot
 
 **Yak/Hind Veterancy (Airfield/Helipad)**
 
-Lvl 1: $1000
-Lvl 2: $1500 (Requires Tech Center)
+- Lvl 1: $1000
+- Lvl 2: $1500 (Requires Tech Center)
 
 **MiG/Longbow Veterancy (Airfield/Helipad + Tech Center)**
 
-Lvl 1: $1000
-Lvl 2: $1500
-Lvl 3: $2000
+- Lvl 1: $1000
+- Lvl 2: $1500
+- Lvl 3: $2000
