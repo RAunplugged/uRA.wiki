@@ -10,19 +10,19 @@ Source code and info: https://github.com/RAunplugged/uRA/releases/tag/v0.35
 #
 ### v0.35 Alpha, noticeable changes:
 
-**Misc. fixes.**
+Misc. fixes.
 
-**Added 'Toney7' as global audio announcement to building of the Allies Tech Center**
+Added 'Toney7' as global audio announcement to building of the Allies Tech Center.
 
-**Removed crazy aircraft production bonuses for the AI (soon about to inherit the upgrade tech).**
+Removed crazy aircraft production bonuses for the AI (soon about to inherit the upgrade tech).
 
-**Tweaked inconsistencies related to the Upgrade Tech Tree and Veterancy.**
+Tweaked inconsistencies related to the Upgrade Tech Tree and Veterancy.
 
-**Polished Upgrade icons and voice related to the Upgrade Tech Tree.**
+Polished Upgrade icons and voice related to the Upgrade Tech Tree.
 
-**Altered Spectator UI to account for visible upgrade icons.**
+Altered Spectator UI to account for visible upgrade icons.
 
-**Fixed Upgrade hotkey being assigned to 'R' (same as defense) by default - now 'O'**
+Fixed Upgrade hotkey being assigned to 'R' (same as defense) by default - now 'O'.
 
 **UPGRADE TECH CHANGES**
 
