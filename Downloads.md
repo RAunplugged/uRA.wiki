@@ -1,74 +1,44 @@
-## Red Alert: Unplugged v0.34 Alpha
+## Red Alert: Unplugged v0.35 Alpha
 
-* Windows installer: [link](https://github.com/RAunplugged/uRA/releases/download/v0.34/RedAlertUnplugged-v0.34.exe)
-* MacOS .zip: [link](https://github.com/RAunplugged/uRA/releases/download/v0.34/RedAlertUnplugged-v0.34-macOS.zip)
-* Linux installer: [link](https://github.com/RAunplugged/uRA/releases/download/v0.34/RedAlertUnplugged-v0.34.AppImage)
-* Winportable: [link](https://github.com/RAunplugged/uRA/releases/download/v0.34/RedAlertUnplugged-v0.34-winportable.zip)
+* Windows installer: [link](https://github.com/RAunplugged/uRA/releases/download/v0.35/RedAlertUnplugged-v0.35.exe)
+* MacOS .zip: [link](https://github.com/RAunplugged/uRA/releases/download/v0.35/RedAlertUnplugged-v0.35-macOS.zip)
+* Linux installer: [link](https://github.com/RAunplugged/uRA/releases/download/v0.35/RedAlertUnplugged-v0.35.AppImage)
+* Winportable: [link](https://github.com/RAunplugged/uRA/releases/download/v0.35/RedAlertUnplugged-v0.35-winportable.zip)
 
-Source code and info: https://github.com/RAunplugged/uRA/releases/tag/v0.34
+Source code and info: https://github.com/RAunplugged/uRA/releases/tag/v0.35
 
 #
-### v0.34 Alpha, noticeable changes:
+### v0.35 Alpha, noticeable changes:
 
-**Added Upgrade Tech Tree** (details at the bottom of the page):
+**Misc. fixes.**
 
-Allies/Soviet veterancy upgrades available for basic units.
+**Added 'Toney7' as global audio announcement to building of the Allies Tech Center**
 
-Unit unlocks for newly added Allies units:
- - Sniper (Britain)
- - Machine Gunner (Germany)
- - Grenade Launcher (France)
- - Tank Destroyer (Germany)
+**Removed crazy aircraft production bonuses for the AI (soon about to inherit the upgrade tech).**
 
-**Tweaked Veterancy Bonuses:**
+**Tweaked inconsistencies related to the Upgrade Tech Tree and Veterancy.**
 
-- Lvl 1: Health +10%, Firepower +10%
-- Lvl 2: Health +20%, Firepower +20%
-- Lvl 3: Health +30%, Firepower +30%, Range +15%, Speed +15%, Self-heal 50%
-- LvL 4: Health +40%, Firepower +40%, Range +15%, Speed +30%, Self-heal 100%, Reload Delay -20%
+**Polished Upgrade icons and voice related to the Upgrade Tech Tree.**
 
-**Medium Tank/German Medium Tank:**
-Damage vs Heavy: 130/170, down from 140/180
+**Altered Spectator UI to account for visible upgrade icons.**
 
-**MRJ/MGG:**
-Can crush infantry.
+**Fixed Upgrade hotkey being assigned to 'R' (same as defense) by default - now 'O'**
 
-**Medics/Mechanics:**
-Speed: 50, down from 56
+**UPGRADE TECH CHANGES**
 
-**UPGRADE CLASSES**
+Check out previous version for more detailed description of the feature: https://github.com/RAunplugged/uRA/releases/tag/v0.34
 
-This version is a draft for the basic upgrade tech tree. It's purpose is to test the stability of the new feature and aims to enable more specific and refined changes with future updates. Its introduction will inevitably upset balancing between factions/countries but is a necessary first step towards a fully featured tech structure.
+**Unit Unlocks - all cost $750**
+Sniper (Britain), MachineGunner (Germany), Grenade Launcher (France) - Requires Radar Dome
+Tank Destroyer (Germany) - Requires Service Depot
 
-Upgrade production time/cost at 2,5x slower than default. $1000 worth of production represents 1 minute at Normal game speed.
+**Yak/Hind Veterancy (Airfield/Helipad)**
 
-Upgrades corresponds with Allies' Spy infiltration bonuses. 
+Lvl 1: $1000
+Lvl 2: $1500 (Requires Tech Center)
 
-**Infantry Veterancy (Barracks)**
-- Lvl 1: Cost $1500
-- Lvl 2: Cost $2000 (Requires Tech Center)
+**MiG/Longbow Veterancy (Airfield/Helipad + Tech Center)**
 
-**Light Vehicle Veterancy, Allies (War Factory)** - Ranger, Light Tank
-- Lvl 1: Cost: $750
-- Lvl 2: Cost: $1000 (Requires Service Depot)
-- Lvl 3: Cost $1500 (Requires SD + Tech Center)
-
-**Light Vehicle Veterancy, Soviet (War Factory)** - Flak Track, APC
-
-- Lvl 1: Cost: $500
-- Lvl 2: Cost: $750 (Requires Service Depot)
-- Lvl 3: Cost $1000 (Requires SD + Tech Center)
-
-**Medium/Heavy Tank Veterancy (WF + Service Depot)**
-- Lvl 1: Cost $750
-- Lvl 2: Cost $1000 (Requires Tech Center)
-
-**Artillery/V2 (WF + Radar Dome)**
-- Lvl 1: Cost $750
-- Lvl 2: Cost $1000
-
-**Unit Unlocks**
-- Sniper (BRT)/MachineGunner (GER)/Grenade Launcher (FRA): Cost $750 (Requires Radar Dome)
-- Tank Destroyer (GER): Cost $1000 (Requires Service Depot)
-
-Full changelog available at: https://github.com/RAunplugged/uRA/wiki
+Lvl 1: $1000
+Lvl 2: $1500
+Lvl 3: $2000
