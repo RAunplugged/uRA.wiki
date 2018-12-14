@@ -15,8 +15,11 @@ Source code and info: https://github.com/RAunplugged/uRA/releases/tag/v0.36
 ### Infantry
 
 Lvl 1: Firepower +10%
+
 Lvl 2: Firepower +20%
+
 Lvl 3: Firepower +30%, Range +15%, Speed +15%, Self-heal 50%
+
 LvL 4: Firepower +40%, Range +15%, Speed +30%, Self-heal 100%, Reload Delay -20%
 
 
